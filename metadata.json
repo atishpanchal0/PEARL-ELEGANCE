@@ -1,0 +1,6 @@
+{
+  "name": "Pearl Elegance",
+  "description": "Vehicle registry and parking management portal for Pearl Elegance (140 flats across Blocks A, B, C).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
